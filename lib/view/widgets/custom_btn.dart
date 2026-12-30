@@ -23,7 +23,7 @@ class CustomBtn extends StatelessWidget {
         width: mWidth,
         height: mHeight,
         decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(20),
+          borderRadius: BorderRadius.circular(10),
           color: AppColors.buttonBgColor,
         ),
         child: Center(
