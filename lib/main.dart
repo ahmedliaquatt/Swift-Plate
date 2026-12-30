@@ -1,5 +1,5 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:swift_plate/view/splash/splash_screen.dart';
+import 'package:swift_plate/view/login/login_screen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -13,8 +13,11 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Swift Plate',
-      theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.deepPurple)),
-      home: SplashScreen(),
+      theme: ThemeData(
+        colorScheme: .fromSeed(seedColor: Colors.deepPurple),
+        fontFamily: 'regular',
+      ),
+      home: LoginScreen(),
     );
   }
 }
